@@ -22,22 +22,22 @@ A curated list of awesome curated lists of many topics.
 
 ## Computer management
 
-* [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 341,319 | 🐛 0 | 📅 2026-11-28 - Applications that can be hosted on your own servers
-* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,091 | 🐛 35 | 📅 2026-01-04 - An up-to-date and curated reading list for designing high scalability, high availability, high stabilityback-end systems.
-* [awesome-shell](https://github.com/alebcay/awesome-shell) ⭐ 38,035 | 🐛 197 | 📅 2025-08-28 - Command-line frameworks, toolkits, guides and gizmos.
-* [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,366 | 🐛 275 | 📅 2024-03-26 - Backups, configuration management, DNS, IMAP/POP3, LDAP, monitoring, SSH, statistics, troubleshooting, virtualization, VPN and more.
-* [awseome-console-services](https://github.com/chubin/awesome-console-services) ⭐ 6,618 | 🐛 37 | 📅 2026-02-01 - A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols).
+* [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 341,626 | 🐛 0 | 📅 2026-11-28 - Applications that can be hosted on your own servers
+* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,111 | 🐛 35 | 📅 2026-01-04 - An up-to-date and curated reading list for designing high scalability, high availability, high stabilityback-end systems.
+* [awesome-shell](https://github.com/alebcay/awesome-shell) ⭐ 38,041 | 🐛 197 | 📅 2025-08-28 - Command-line frameworks, toolkits, guides and gizmos.
+* [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,363 | 🐛 275 | 📅 2024-03-26 - Backups, configuration management, DNS, IMAP/POP3, LDAP, monitoring, SSH, statistics, troubleshooting, virtualization, VPN and more.
+* [awseome-console-services](https://github.com/chubin/awesome-console-services) ⭐ 6,621 | 🐛 38 | 📅 2026-02-01 - A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols).
 * [awesome-awesomewm](https://github.com/atsepkov/awesome-awesome-wm) ⭐ 544 | 🐛 3 | 📅 2026-08-28 - A curated list of awesome tools/scripts/configs for Awesome Window Manager.
 
 ## Data processing
 
-* [awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata) ⭐ 14,750 | 🐛 1 | 📅 2026-11-13 - Big data frameworks, resources and other awesomeness.
+* [awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata) ⭐ 14,751 | 🐛 2 | 📅 2026-11-13 - Big data frameworks, resources and other awesomeness.
 * [awesome-hadoop](https://github.com/youngwookim/awesome-hadoop) ⭐ 1,117 | 🐛 2 | 📅 2024-05-07 - Hadoop ecosystem resources.
-* [awesome-storage](https://github.com/okhosting/awesome-storage/) ⭐ 1,037 | 🐛 8 | 📅 2024-03-22 - A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.
+* [awesome-storage](https://github.com/okhosting/awesome-storage/) ⭐ 1,038 | 🐛 8 | 📅 2024-03-22 - A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.
 
 ## Editors
 
-* [awesome-vscode](https://github.com/viatsko/awesome-vscode) ⭐ 29,276 | 🐛 95 | 🌐 JavaScript | 📅 2026-06-21 - A curated list of delightful VS Code packages and resources.
+* [awesome-vscode](https://github.com/viatsko/awesome-vscode) ⭐ 29,279 | 🐛 95 | 🌐 JavaScript | 📅 2026-06-21 - A curated list of delightful VS Code packages and resources.
 * [awesome-emacs](https://github.com/emacs-tw/awesome-emacs) ⭐ 9,427 | 🐛 38 | 📅 2026-09-02 - A community driven list of useful Emacs packages, libraries and others.
 * [awesome-vim](https://github.com/akrawchyk/awesome-vim) ⭐ 2,134 | 🐛 15 | 📅 2025-06-06 - Plugins are organized by section and ordered alphabetically.
 * [awesome-atom](https://github.com/mehcode/awesome-atom) ⚠️ Archived - A curated list of delightful Atom packages and resources.
@@ -45,7 +45,7 @@ A curated list of awesome curated lists of many topics.
 
 ## Front-end development
 
-* [awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,427 | 🐛 50 | 📅 2026-09-04 - A collection of awesome things regarding React ecosystem.
+* [awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,439 | 🐛 51 | 📅 2026-09-04 - A collection of awesome things regarding React ecosystem.
 * [awesome-rest](https://github.com/marmelab/awesome-rest) ⭐ 3,936 | 🐛 12 | 📅 2026-11-23 - Resources about RESTful API architecture, development, test, and performance.
 * [awesome-jquery](https://github.com/petk/awesome-jquery) ⭐ 982 | 🐛 0 | 📅 2026-01-01 - A curated list of jQuery plugins and resources.
 * [awesome-dojo](https://github.com/petk/awesome-dojo) ⭐ 99 | 🐛 0 | 📅 2026-10-26 - Dojo JavaScript Toolkit.
@@ -54,16 +54,16 @@ A curated list of awesome curated lists of many topics.
 
 ## Programming languages
 
-* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,681 | 🐛 17 | 🌐 Python | 📅 2026-11-28 - Files, dates, text processing, NLP, imagery, audio, video, geolocation, web frameworks, OAuth, web crawling, networking, GUI, game development, testing, science and data analysis and machine learning.
-* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,493 | 🐛 97 | 🌐 Go | 📅 2026-11-28 - Go frameworks, libraries and software.
-* [awesome-cpp](https://github.com/fffaraz/awesome-cpp) ⭐ 74,667 | 🐛 286 | 📅 2026-11-20 - C/C++ frameworks, libraries, and resources.
-* [awesome-rust](https://github.com/kud1ing/awesome-rust) ⭐ 60,884 | 🐛 10 | 🌐 Rust | 📅 2026-11-28 - A curated list of Rust code and resources.
-* [awesome-java](https://github.com/akullpp/awesome-java) ⭐ 49,661 | 🐛 55 | 📅 2026-09-23 - Build tool, code analysis, database, GUI, IDE, JSON, machine learning, PDF, science, testing and web crawling.
-* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,036 | 🐛 48 | 📅 2026-11-26 - JavaScript libraries, resources and shiny things.
-* [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,816 | 🐛 93 | 📅 2026-10-30 - Frameworks, templating, URL, e-mail, files, imagery, testing, security, documentation, geolocation, date, PDF, search and authentication.
-* [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,741 | 🐛 237 | 📅 2026-03-26 - .NET libraries, tools, frameworks and software.
+* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,923 | 🐛 19 | 🌐 Python | 📅 2026-11-28 - Files, dates, text processing, NLP, imagery, audio, video, geolocation, web frameworks, OAuth, web crawling, networking, GUI, game development, testing, science and data analysis and machine learning.
+* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,686 | 🐛 97 | 🌐 Go | 📅 2026-11-28 - Go frameworks, libraries and software.
+* [awesome-cpp](https://github.com/fffaraz/awesome-cpp) ⭐ 74,685 | 🐛 286 | 📅 2026-11-20 - C/C++ frameworks, libraries, and resources.
+* [awesome-rust](https://github.com/kud1ing/awesome-rust) ⭐ 60,914 | 🐛 8 | 🌐 Rust | 📅 2026-11-29 - A curated list of Rust code and resources.
+* [awesome-java](https://github.com/akullpp/awesome-java) ⭐ 49,672 | 🐛 56 | 📅 2026-09-23 - Build tool, code analysis, database, GUI, IDE, JSON, machine learning, PDF, science, testing and web crawling.
+* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,034 | 🐛 48 | 📅 2026-11-26 - JavaScript libraries, resources and shiny things.
+* [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,818 | 🐛 93 | 📅 2026-10-30 - Frameworks, templating, URL, e-mail, files, imagery, testing, security, documentation, geolocation, date, PDF, search and authentication.
+* [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,743 | 🐛 237 | 📅 2026-03-26 - .NET libraries, tools, frameworks and software.
 * [awesome-elixir](https://github.com/h4cc/awesome-elixir) ⭐ 13,165 | 🐛 45 | 🌐 Elixir | 📅 2025-10-12 - Elixir libraries, resources and shiny things.
-* [awesome-scala](https://github.com/lauris/awesome-scala) ⭐ 9,270 | 🐛 14 | 🌐 Python | 📅 2024-09-20 - Scala frameworks, libraries and software.
+* [awesome-scala](https://github.com/lauris/awesome-scala) ⭐ 9,269 | 🐛 14 | 🌐 Python | 📅 2024-09-20 - Scala frameworks, libraries and software.
 * [awesome-R](https://github.com/qinwf/awesome-R) ⭐ 6,546 | 🐛 30 | 🌐 R | 📅 2025-09-18 - packages, IDEs, learning courses.
 * [awesome-cmake](https://github.com/onqtam/awesome-cmake) ⭐ 5,454 | 🐛 5 | 📅 2026-08-13 - CMake scripts, modules, examples and others - for C/C++ software.
 * [awesome-typescript](https://github.com/dzharii/awesome-typescript) ⚠️ Archived - A collection of awesome TypeScript resources for client-side and server-side development. Write your awesome JavaScript in TypeScript
@@ -78,16 +78,16 @@ A curated list of awesome curated lists of many topics.
 * [awesome-julia](https://github.com/melvin0008/awesome-julia) ⚠️ Archived - List of Julia resources and packages.
 * [awesome-c](https://notabug.org/koz.ross/awesome-c) - C frameworks, libraries, resources and other cool stuff.
 * awesome-ruby - Ruby libraries, tools, frameworks and software
-  * [@markets](https://github.com/markets/awesome-ruby) ⭐ 14,190 | 🐛 14 | 📅 2026-11-17
+  * [@markets](https://github.com/markets/awesome-ruby) ⭐ 14,192 | 🐛 14 | 📅 2026-11-17
   * [@Sdogruyol](https://github.com/Sdogruyol/awesome-ruby) ⚠️ Archived
 * [awesome-swift](https://awesome-swift.zeef.com/robin.eggenkamp) - Swift documentation, projects, tutorials, updates, etc
 
 ## Sciences
 
-* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) ⭐ 7,223 | 🐛 88 | 📅 2026-07-15 - Cryptography and encryption resources.
+* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) ⭐ 7,225 | 🐛 90 | 📅 2026-07-15 - Cryptography and encryption resources.
 * [awesome-materials-informatics](https://github.com/tilde-lab/awesome-materials-informatics) ⭐ 536 | 🐛 6 | 📅 2026-11-24 - Curated list of known efforts in materials informatics
 * [awesome-space-books](https://github.com/Hunter-Github/awesome-space-books) ⭐ 174 | 🐛 6 | 📅 2024-04-12 - (mostly) offline reference books on space technology, science and history of spaceflight.
-* [awesome-space](https://github.com/elburz/awesome-space) ⭐ 132 | 🐛 1 | 📅 2026-10-17 - Jobs, Media, Rockets, Research, and other Space-related Open Source resources.
+* [awesome-space](https://github.com/elburz/awesome-space) ⭐ 132 | 🐛 2 | 📅 2026-10-17 - Jobs, Media, Rockets, Research, and other Space-related Open Source resources.
 * [awesome-molecular-dynamics](https://github.com/ipudu/awesome-molecular-dynamics) ⭐ 131 | 🐛 2 | 📅 2021-08-02 - A curated list of awesome Molecular Dynamics libraries, tools and software.
 * \[awesome-biology] - Not yet! Do it yourself!
 * awesome-chemistry
@@ -117,21 +117,21 @@ A curated list of awesome curated lists of many topics.
 
 ## Security
 
-* [Vulnerability and Monitoring Tools](https://github.com/sbilly/awesome-security) ⭐ 15,183 | 🐛 430 | 📅 2026-01-11 - A collection of awesome software, libraries, documents, books, resources and cool stuff about security.
-* [Web Security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,113 | 🐛 32 | 🌐 Python | 📅 2026-11-02 - Web application vulnerability List
-* [Information Security Resources](https://github.com/onlurking/awesome-infosec) ⭐ 5,801 | 🐛 23 | 📅 2026-08-28 - A curated list of awesome information security resources.
+* [Vulnerability and Monitoring Tools](https://github.com/sbilly/awesome-security) ⭐ 15,185 | 🐛 439 | 📅 2026-01-11 - A collection of awesome software, libraries, documents, books, resources and cool stuff about security.
+* [Web Security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,118 | 🐛 33 | 🌐 Python | 📅 2026-11-02 - Web application vulnerability List
+* [Information Security Resources](https://github.com/onlurking/awesome-infosec) ⭐ 5,802 | 🐛 23 | 📅 2026-08-28 - A curated list of awesome information security resources.
 * [OSX Security](https://github.com/kai5263499/osx-security-awesome) ⭐ 795 | 🐛 0 | 📅 2026-10-13 - OSX vulnerability List
 
 ## Other
 
-* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,543 | 🐛 171 | 📅 2026-11-27 - A topic-centric list of HQ open datasets.
-* [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,310 | 🐛 206 | 📅 2026-09-21 - Remote working: job boards, articles, communities, and other resources.
-* [awesome-static-analysis](https://github.com/mre/awesome-static-analysis/) ⭐ 14,930 | 🐛 0 | 🌐 Rust | 📅 2026-11-23 - A curated list of static analysis tools, linters and code quality checkers for various programming languages.
+* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,553 | 🐛 172 | 📅 2026-11-28 - A topic-centric list of HQ open datasets.
+* [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,331 | 🐛 207 | 📅 2026-09-21 - Remote working: job boards, articles, communities, and other resources.
+* [awesome-static-analysis](https://github.com/mre/awesome-static-analysis/) ⭐ 14,930 | 🐛 1 | 🌐 Rust | 📅 2026-11-23 - A curated list of static analysis tools, linters and code quality checkers for various programming languages.
 * [awesome-graph-classification](https://github.com/benedekrozemberczki/awesome-graph-classification) ⭐ 4,805 | 🐛 0 | 🌐 Python | 📅 2023-03-18 - A curated list of important graph embedding, classification and representation learning papers with implementations.
-* [Internet of Things (IoT)](https://github.com/HQarroum/awesome-iot) ⭐ 4,580 | 🐛 13 | 📅 2026-11-21 - A curated list of awesome Internet of Things projects and resources.
+* [Internet of Things (IoT)](https://github.com/HQarroum/awesome-iot) ⭐ 4,580 | 🐛 14 | 📅 2026-11-21 - A curated list of awesome Internet of Things projects and resources.
 * [awesome-decision-tree-papers](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) ⭐ 2,479 | 🐛 4 | 🌐 Python | 📅 2025-12-28 - A collection of research papers on decision, classification and regression trees with implementations.
 * [awesome-community-detection](https://github.com/benedekrozemberczki/awesome-community-detection) ⭐ 2,453 | 🐛 0 | 🌐 Python | 📅 2025-12-20 - A curated list of community detection techniques.
-* [awesome-os](https://github.com/jubalh/awesome-os) ⭐ 2,328 | 🐛 3 | 📅 2026-11-11 - A curated list of operating systems and their design.
+* [awesome-os](https://github.com/jubalh/awesome-os) ⭐ 2,329 | 🐛 6 | 📅 2026-11-11 - A curated list of operating systems and their design.
 * [awesome-fraud-detection-papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) ⭐ 1,845 | 🐛 3 | 🌐 Python | 📅 2026-01-05 - A curated list of data mining papers about fraud detection.
 * [awesome-unix](https://github.com/sirredbeard/Awesome-UNIX) ⭐ 1,793 | 🐛 4 | 📅 2026-07-29 - History of UNIX software and principles.
 * [awesome-open-company](https://github.com/waldyrious/awesome-open-company) ⭐ 1,328 | 🐛 12 | 📅 2024-03-30 - Companies that embrace values of openness and transparency.
@@ -153,4 +153,4 @@ For contributing, [open an issue](https://github.com/emijrp/awesome-awesome/issu
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
